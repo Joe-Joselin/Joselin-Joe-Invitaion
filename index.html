@@ -185,7 +185,7 @@ html{scroll-behavior:smooth}
 var PHOTOS={s1:"1.jpeg",s2:"2.jpeg",s3:"3.jpeg",s4:"4.jpeg",s5:"5.jpg"};
 for(var k in PHOTOS){if(PHOTOS[k]){var e=document.getElementById(k);e.classList.remove('empty');e.style.backgroundImage='url("'+PHOTOS[k]+'")';}}
 /* ===== MUSIC: paste your song URL (direct .mp3 link) below. Empty = temporary built-in melody ===== */
-var SONG_URL="";
+var SONG_URL="audio/songs.mp3";
 var AC,tm,au,pl=false,st=0;
 var PR=[[62,66,69],[57,61,64],[59,62,66],[54,57,61],[55,59,62],[62,66,69],[55,59,62],[57,61,64]],PT=[0,1,2,1,2,1,2,1];
 function nt(m,d,v){var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type='triangle';o.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}
